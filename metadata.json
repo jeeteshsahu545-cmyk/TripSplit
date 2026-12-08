@@ -1,0 +1,6 @@
+{
+  "name": "TripSplit",
+  "description": "Collaborative group trip planner with multi-stop route planning, late-joiner expense tracking, and deterministic debt settlement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
